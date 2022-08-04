@@ -2,7 +2,7 @@
 
 ## Database Schema Design
 
-<'insert database schema here'>
+[Database Schema](https://dbdiagram.io/d/62d620780d66c74655ffe220)
 
 ## API Documentation
 
