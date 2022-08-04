@@ -2,7 +2,7 @@
 
 ## Database Schema Design
 
-[![Database Schema](https://dbdiagram.io/d/62d620780d66c74655ffe220)]
+[[Database Schema](https://dbdiagram.io/d/62d620780d66c74655ffe220)]
 
 ## API Documentation
 
