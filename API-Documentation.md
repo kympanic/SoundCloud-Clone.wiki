@@ -1060,7 +1060,7 @@ Update and return an existing comment.
 * Require proper authorization: Comment must belong to the current user
 * Request
   * Method: PUT
-  * URL: /users/:userId/comments/:commendId
+  * URL: /comments/:commendId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1125,7 +1125,7 @@ Delete an existing comment.
 * Require proper authorization: Comment must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /users/:userId/comments/:commentId
+  * URL: /comments/:commentId
   * Body: none
 
 * Successful Response
@@ -1272,7 +1272,7 @@ Returns the details of an album specified by its id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /albums/:albumsId%description
+  * URL: /albums/:albumsId
   * Body: none
 
 * Successful Response
@@ -1386,7 +1386,7 @@ Updates and returns an existing album.
 * Require proper authorization: Album must belong to the current user
 * Request
   * Method: PUT
-  * URL: /users/:userId/albums/:albumId
+  * URL: /albums/:albumId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1454,7 +1454,7 @@ Deletes an existing album.
 * Require proper authorization: Album must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /users/:userId/albums/:albumsId
+  * URL: /albums/:albumsId
   * Body: none
 
 * Successful Response
