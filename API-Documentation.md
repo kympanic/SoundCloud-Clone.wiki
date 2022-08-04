@@ -647,7 +647,7 @@ Creates and returns a new playlist.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /user/:userId/playlists/
+  * URL: /user/:userId/playlists
   * Headers:
     * Content-Type: application/json
   * Body:
