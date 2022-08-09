@@ -2,7 +2,8 @@
 
 ## Database Schema Design
 
-[[Database Schema](https://dbdiagram.io/d/62d620780d66c74655ffe220)]
+<img width="1284" alt="Screen Shot 2022-08-08 at 9 54 12 PM" src="https://user-images.githubusercontent.com/98551224/183567537-b2d93960-bfe3-4a8d-b642-32e978afbff1.png">
+
 
 ## API Documentation
 
