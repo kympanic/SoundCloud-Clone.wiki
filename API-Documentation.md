@@ -2,7 +2,8 @@
 
 ## Database Schema Design
 
-<img width="1284" alt="Screen Shot 2022-08-08 at 9 54 12 PM" src="https://user-images.githubusercontent.com/98551224/183567537-b2d93960-bfe3-4a8d-b642-32e978afbff1.png">
+<img width="1335" alt="Screen Shot 2022-08-13 at 3 31 09 PM" src="https://user-images.githubusercontent.com/98551224/184515463-99ae571c-d799-431a-8c60-e3f137b6aad2.png">
+
 
 
 ## API Documentation
