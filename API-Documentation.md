@@ -274,7 +274,7 @@ Returns all the songs created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/users/:userId/songs
+  * URL: /api/user/songs
   * Body: none
 
 * Successful Response
@@ -1197,7 +1197,7 @@ Returns all the Albums created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/users/:userId/albums
+  * URL: /api/user/albums
   * Body: none
 
 * Successful Response
