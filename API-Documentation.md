@@ -1274,7 +1274,7 @@ Returns the details of an album specified by its id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /api/albums/:albumsId
+  * URL: /api/albums/:albumId
   * Body: none
 
 * Successful Response
