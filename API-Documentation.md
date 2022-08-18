@@ -649,7 +649,7 @@ Creates and returns a new playlist.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/users/:userId/playlists
+  * URL: /api/playlists
   * Headers:
     * Content-Type: application/json
   * Body:
