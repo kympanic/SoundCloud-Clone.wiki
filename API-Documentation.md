@@ -916,7 +916,7 @@ Returns all the playlists created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/users/:userId/playlists
+  * URL: /api/user/playlists
   * Body: none
 
 * Successful Response
